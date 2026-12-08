@@ -1,49 +1,16 @@
 import "./App.css";
-
+import Navbar from "./components/Navbar";
+import TextForm from "./components/TextForm";
+import About from "./components/about";
 function App() {
   return (
     <>
-      <nav className="navbar md:navbar-expand bg-1">
-        <div class="container-fluid">
-          <a class="navbar-brand" href="#">
-            TextUtills
-          </a>
-          <button
-            class="btn-icon navbar-toggler"
-            type="button"
-            data-bs-toggle="drawer"
-            data-bs-target="#navbarDrawer"
-            aria-controls="navbarDrawer"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon" aria-hidden="true"></span>
-          </button>
-          <dialog
-            class="drawer drawer-end"
-            id="navbarDrawer"
-            aria-labelledby="navbarDrawerLabel"
-          >
-            <div class="drawer-body mb-2 md:mb-0">
-              <ul class="nav navbar-nav me-auto">
-                <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="#">
-                    Home
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#">
-                    About
-                  </a>
-                </li>
-              </ul>
-             <form class="d-flex" role="search">
-              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-              <button class="btn-outline theme-success" type="submit">Search</button>
-             </form>
-            </div>
-          </dialog>
-        </div>
-      </nav>
+      <Navbar title="TextUtills" abouttext="About TextUtills"/>
+      {/* <div className="container">
+          <TextForm headings="Enter your text to analyze" />
+      </div> */}
+      <About />
+
     </>
   );
 }
